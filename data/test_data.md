@@ -1,0 +1,8 @@
+- Paris is the capital of France.
+- Rome is the capital of Italy.
+- Tokyo is the capital of Japan.
+- The Earth orbits the Sun.
+- The Moon is Earth's natural satellite.
+- At standard atmospheric pressure, pure water freezes at 0 °C.
+- A triangle has three sides.
+- An adult human typically has 206 bones.

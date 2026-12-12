@@ -1,0 +1,74 @@
+[
+  {
+    "user_input": "What is the capital of France?",
+    "response": "The capital of France is Paris.",
+    "retrieved_contexts": [
+      "Paris is the capital of France",
+      ".\n\nTokyo is the capital of Japan"
+    ],
+    "reference": "Paris is the capital of France."
+  },
+  {
+    "user_input": "Which country has Rome as its capital?",
+    "response": "Italy",
+    "retrieved_contexts": [
+      ".\n\nRome is the capital of Italy",
+      "Paris is the capital of France"
+    ],
+    "reference": "Italy has Rome as its capital."
+  },
+  {
+    "user_input": "What is the capital of Japan?",
+    "response": "The capital of Japan is Tokyo.",
+    "retrieved_contexts": [
+      ".\n\nTokyo is the capital of Japan",
+      "Paris is the capital of France"
+    ],
+    "reference": "Tokyo is the capital of Japan."
+  },
+  {
+    "user_input": "Does the Earth orbit the Sun or the Moon?",
+    "response": "The Earth orbits the Sun.",
+    "retrieved_contexts": [
+      ".\n\nThe Earth orbits the Sun",
+      ".\n\nThe Moon is Earth's natural satellite"
+    ],
+    "reference": "The Earth orbits the Sun."
+  },
+  {
+    "user_input": "What is the Moon in relation to Earth?",
+    "response": "The Moon is Earth's natural satellite.",
+    "retrieved_contexts": [
+      ".\n\nThe Moon is Earth's natural satellite",
+      ".\n\nThe Earth orbits the Sun"
+    ],
+    "reference": "The Moon is Earth's natural satellite."
+  },
+  {
+    "user_input": "At what temperature does pure water freeze at standard atmospheric pressure?",
+    "response": "0 °C",
+    "retrieved_contexts": [
+      ".\n\nAt standard atmospheric pressure, pure water freezes at 0 °C",
+      ".\n\nThe Earth orbits the Sun"
+    ],
+    "reference": "Pure water freezes at 0 °C at standard atmospheric pressure."
+  },
+  {
+    "user_input": "How many sides does a triangle have?",
+    "response": "A triangle has three sides.",
+    "retrieved_contexts": [
+      ".\n\nA triangle has three sides",
+      ".\n\nAn adult human typically has 206 bones."
+    ],
+    "reference": "A triangle has three sides."
+  },
+  {
+    "user_input": "How many bones does an adult human typically have?",
+    "response": "An adult human typically has 206 bones.",
+    "retrieved_contexts": [
+      ".\n\nAn adult human typically has 206 bones.",
+      ".\n\nA triangle has three sides"
+    ],
+    "reference": "An adult human typically has 206 bones."
+  }
+]

@@ -28,7 +28,7 @@ llm = ChatOpenAI(model=MODEL_NAME)
 
 vectorstore = Chroma(
     embedding_function=embedding_function,
-    collection_name='budapest_attractions',
+    collection_name='test_data_set',
     persist_directory='./travel_db'
 )
 
@@ -82,20 +82,21 @@ gr_builder.add_edge('llm', END)
 graph = gr_builder.compile()
 
 
-user_question = 'What to do in spring?'
+if __name__ == '__main__':
+    user_question = 'Capital of france?'
 
-result = graph.invoke({
-    'messages': [
-        ('human', user_question)
-    ]
-})
+    result = graph.invoke({
+        'messages': [
+            ('human', user_question)
+        ]
+    })
 
-print(result['messages'][-1].content)
+    print(result['messages'][-1].content)
 
-sources = result['sources']
+    sources = result['sources']
 
-for i, source in enumerate(sources, start=1):
-    print(f"\n--- Result {i} ---")
-    print("Source:", source)
+    for i, source in enumerate(sources, start=1):
+        print(f"\n--- Result {i} ---")
+        print("Source:", source)
 
 

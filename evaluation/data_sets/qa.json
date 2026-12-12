@@ -1,0 +1,34 @@
+[
+  {
+    "user_input": "What is the capital of France?",
+    "reference": "Paris is the capital of France."
+  },
+  {
+    "user_input": "Which country has Rome as its capital?",
+    "reference": "Italy has Rome as its capital."
+  },
+  {
+    "user_input": "What is the capital of Japan?",
+    "reference": "Tokyo is the capital of Japan."
+  },
+  {
+    "user_input": "Does the Earth orbit the Sun or the Moon?",
+    "reference": "The Earth orbits the Sun."
+  },
+  {
+    "user_input": "What is the Moon in relation to Earth?",
+    "reference": "The Moon is Earth's natural satellite."
+  },
+  {
+    "user_input": "At what temperature does pure water freeze at standard atmospheric pressure?",
+    "reference": "Pure water freezes at 0 °C at standard atmospheric pressure."
+  },
+  {
+    "user_input": "How many sides does a triangle have?",
+    "reference": "A triangle has three sides."
+  },
+  {
+    "user_input": "How many bones does an adult human typically have?",
+    "reference": "An adult human typically has 206 bones."
+  }
+]
